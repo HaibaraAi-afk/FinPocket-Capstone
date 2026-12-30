@@ -96,7 +96,7 @@ Rata-rata cross-validation (5-fold): **0,8997**.
 | TensorFlow (distilasi RF) | Training | 76.784,68 | 218.951,83 | 0,9483 |
 | TensorFlow (distilasi RF) | Test | 74.892,16 | 287.950,88 | 0,9249 |
 
-Model TensorFlow hasil distilasi Random Forest mencatat error test yang lebih rendah dibanding model Random Forest-nya (MAE 74.892 vs 205.585; R² 0,925 vs 0,887) dengan ukuran model yang jauh lebih kecil dan siap dikonversi ke TFLite/TF.js.
+Model TensorFlow hasil distilasi Random Forest mencatat error test yang lebih rendah dibanding model Random Forest-nya (MAE 74.892 vs 205.585; R² 0,925 vs 0,887). Modelnya ringan (9.288 parameter) dan siap dikonversi ke TFLite maupun TF.js.
 
 ### 3. K-Nearest Neighbors
 
